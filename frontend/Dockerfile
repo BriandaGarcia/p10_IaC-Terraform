@@ -13,7 +13,7 @@ ENV npm_config_update_notifier=false
 
 COPY package.json ./
 
-RUN npm install --no-audit --no-fund
+RUN npm install --no-audit --no-fund --fetch-retries=5 --fetch-retry-mintimeout=20000
 
 COPY . .
 
