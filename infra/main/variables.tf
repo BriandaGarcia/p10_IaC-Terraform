@@ -53,3 +53,4 @@ variable "ami_id" {
   default     = null
 }
 # Verificacion de pipeline CI en us-east-2
+# Verificacion de pipeline CI en us-east-2
